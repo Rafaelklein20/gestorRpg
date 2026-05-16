@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CONFIGURAÇÃO DO TEMA FANTASIA (Tons de pergaminho, madeira e bordas suaves) */
+.theme-fantasy {
+    --bg-principal: #0d0b08;      /* Marrom escuro quase preto */
+    --bg-card: #14110d;           /* Marrom taverna */
+    --bg-card-hover: #1e1913;
+    --cor-texto: #e6dfd5;         /* Branco pergaminho */
+    --cor-mutado: #a69e94;
+    --cor-acento: #d97706;        /* Amber (Dourado de RPG) */
+    --cor-acento-hover: #f59e0b;
+    --rpg-radius: 12px;           /* Bordas arredondadas e amigáveis */
+    font-family: 'Georgia', serif; /* Fonte clássica de livro de fantasia */
+}
+
+/* CONFIGURAÇÃO DO TEMA CYBERPUNK (Alto contraste, preto profundo e luzes neon) */
+.theme-cyberpunk {
+    --bg-principal: #030308;      /* Preto cibernético puro */
+    --bg-card: #080912;           /* Azul escuro corporativo */
+    --bg-card-hover: #111224;
+    --cor-texto: #00ffcc;         /* Verde Ciano Neon */
+    --cor-mutado: #707590;
+    --cor-acento: #ff0055;        /* Rosa Shocking Neon */
+    --cor-acento-hover: #ff3377;
+    --rpg-radius: 0px;            /* Bordas 100% secas e quadradas, estilo interface */
+    font-family: 'Courier New', monospace; /* Fonte com cara de terminal hacker */
+    border-color: var(--cor-acento) !important;
+}
