@@ -20,6 +20,10 @@ Route::get('/home', function () {
     return Inertia::render('CampanhasLobby');
 })->middleware(['auth', 'verified'])->name('campanhasLobby');
 
+Route::get('/personagem/criar', function () {
+    return inertia('Personagem/Criar');
+})->name('personagem.criar');
+
 // GRUPO DE ROTAS DA CAMPANHA (Apontando para o nome exato do seu controller em português)
 Route::middleware(['auth'])->group(function () {
     Route::get('/campanha/{id}/mestre', [CampanhaController::class, 'painelMestre'])->name('campanha.mestre');
